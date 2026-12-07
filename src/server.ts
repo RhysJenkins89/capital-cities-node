@@ -9,6 +9,7 @@ const database = require("../database/database");
       console.log(`App is listening on port ${config.port}.`);
     });
   } catch (error) {
+    // The following doesn't work: catch (error: Error)
     console.error("Failed to start server:", error);
     process.exit(1);
   }
